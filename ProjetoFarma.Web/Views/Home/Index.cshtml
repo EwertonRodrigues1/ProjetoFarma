@@ -1,0 +1,22 @@
+﻿@{
+    ViewData["Title"] = "Página Inicial";
+}
+
+<div class="container mt-5">
+    <h1>Sistema de Controle Financeiro Comercial</h1>
+
+    <p class="lead">Bem-vindo, @ViewBag.Usuario</p>
+
+    <div class="list-group mt-4">
+        <a href="#" class="list-group-item list-group-item-action">Controle de Investimento</a>
+        <a href="#" class="list-group-item list-group-item-action">Formulário de Proposta de Ação</a>
+        <a href="#" class="list-group-item list-group-item-action">Aprovação de Formulário de Proposta de Ação</a>
+        <a href="#" class="list-group-item list-group-item-action">Controle de Formulários Recebidos</a>
+        <a href="#" class="list-group-item list-group-item-action">Aprovação de Formulários para Pagamentos</a>
+    </div>
+
+    <div class="mt-4">
+        <a asp-controller="Usuarios" asp-action="Index" class="btn btn-secondary">Gerenciar Usuários</a>
+        <a asp-controller="Login" asp-action="Logout" class="btn btn-danger">Sair</a>
+    </div>
+</div>

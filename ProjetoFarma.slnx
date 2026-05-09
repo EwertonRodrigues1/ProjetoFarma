@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ProjetoFarma.Application/ProjetoFarma.Application.csproj" />
+  <Project Path="ProjetoFarma.Domain/ProjetoFarma.Domain.csproj" />
+  <Project Path="ProjetoFarma.Infrastructure/ProjetoFarma.Infrastructure.csproj" />
+  <Project Path="ProjetoFarma.Web/ProjetoFarma.Web.csproj" />
+</Solution>

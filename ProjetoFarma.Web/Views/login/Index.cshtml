@@ -1,0 +1,32 @@
+﻿@{
+    ViewData["Title"] = "Login";
+}
+
+<h2>Login</h2>
+
+@if (ViewBag.Erro != null)
+{
+    <div class="alert alert-danger">
+        @ViewBag.Erro
+    </div>
+}
+
+<form method="post">
+    <div class="mb-3">
+        <label>Email</label>
+        <input name="email" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label>Senha</label>
+        <input name="senha" type="password" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Entrar</button>
+</form>
+
+<hr />
+
+<a asp-controller="Usuarios" asp-action="Create" class="btn btn-success">
+    Cadastrar novo usuário
+</a>
